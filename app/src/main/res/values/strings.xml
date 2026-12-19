@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Student Counter</string>
+    <string name="title_students">Saved Students</string>
+    <string name="heading_add">Add Student</string>
+    <string name="subheading_add">Records are saved to Cloud Firestore as Student-01, Student-02, ...</string>
+    <string name="hint_name">Student Name</string>
+    <string name="hint_section">Section</string>
+    <string name="btn_save">Save Student</string>
+    <string name="btn_view">View Students</string>
+    <string name="btn_retry">Retry</string>
+    <string name="err_name_required">Student name is required</string>
+    <string name="err_section_required">Section is required</string>
+    <string name="msg_fill_all">Please fill in both Student Name and Section before saving.</string>
+    <string name="msg_saved">Saved successfully as %1$s</string>
+    <string name="msg_save_failed">Could not save the student. Check your internet connection and try again.</string>
+    <string name="msg_empty">No students saved yet.\nGo back and add your first student.</string>
+    <string name="msg_load_failed">Could not load students. Check your internet connection and try again.</string>
+    <string name="label_name">Name: %1$s</string>
+    <string name="label_section">Section: %1$s</string>
+</resources>
