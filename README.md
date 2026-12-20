@@ -58,13 +58,8 @@ counters/
    This file is listed in `.gitignore` and is **not** included in the repository for security reasons.
 5. Click **Sync Project with Gradle Files**, then run the app on an emulator or device with internet access.
 
-> ⚠️ **Security note:** Firestore *test mode* rules are open to everyone and expire after 30 days.
-> They are used here for development/learning only and are **not suitable for a production app**.
 
-## Screenshots
-| Input screen | Validation error |
-|---|---|
-| ![Input screen](docs/screenshots/input_screen.png) | ![Validation](docs/screenshots/validation.png) |
+
 
 | Student list | Firestore console |
 |---|---|
