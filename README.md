@@ -1,5 +1,5 @@
 # Student Counter – Firebase Cloud Firestore (Assignment 04)
-
+Firestore link : https://console.firebase.google.com/project/studentcounter-ad0f1/firestore/databases/-default-/data/~2Fstudents~2FStudent-01?utm_source=chatgpt.com
 **Course:** Mobile Application Development (CS02310) – Fall 2026, The University of Lahore
 **Student:** Maryam Ijaz | **ID:** 70144999 | **Section:** 7X
 
@@ -59,11 +59,6 @@ counters/
 5. Click **Sync Project with Gradle Files**, then run the app on an emulator or device with internet access.
 
 
-
-
-| Student list | Firestore console |
-|---|---|
-| ![Student list](docs/screenshots/student_list.png) | ![Firestore](docs/screenshots/firestore_console.png) |
 
 ## Project structure
 ```
